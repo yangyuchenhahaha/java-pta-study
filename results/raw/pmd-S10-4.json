@@ -1,0 +1,1 @@
+{"app": 6582, "benchmark": "pmd", "contexts": 88621, "exit": 0, "policy": "S10", "reach": 13776, "rep": 4, "rss_kib": 2730232, "seconds": 23.655, "solver_s": [7.03, 9.62], "status": "ok"}

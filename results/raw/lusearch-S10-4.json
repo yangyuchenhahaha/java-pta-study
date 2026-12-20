@@ -1,0 +1,1 @@
+{"app": 1047, "benchmark": "lusearch", "contexts": 96728, "exit": 0, "policy": "S10", "reach": 8528, "rep": 4, "rss_kib": 2607708, "seconds": 19.59, "solver_s": [4.34, 9.6], "status": "ok"}

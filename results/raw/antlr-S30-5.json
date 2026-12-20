@@ -1,0 +1,1 @@
+{"app": 1517, "benchmark": "antlr", "contexts": 134621, "exit": 0, "policy": "S30", "reach": 8667, "rep": 5, "rss_kib": 3080720, "seconds": 21.966, "solver_s": [4.32, 10.94], "status": "ok"}

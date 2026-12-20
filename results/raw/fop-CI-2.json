@@ -1,0 +1,1 @@
+{"app": 1462, "benchmark": "fop", "contexts": 15881, "exit": 0, "policy": "CI", "reach": 15881, "rep": 2, "rss_kib": 1114740, "seconds": 11.176, "solver_s": [7.74], "status": "ok"}

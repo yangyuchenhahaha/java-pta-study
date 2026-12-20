@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 279">
+<g font-family="TeX Gyre Termes, Liberation Serif, serif" font-size="17" fill="#192d43">
+<text x="727" y="18" text-anchor="middle" >Speedup</text>
+<text x="212" y="18" text-anchor="middle" font-weight="bold">APTS (%)</text>
+<text x="391" y="18" text-anchor="middle" font-weight="bold">Poly (%)</text>
+<text x="570" y="18" text-anchor="middle" font-weight="bold">Cast (%)</text>
+<text x="43" y="61" text-anchor="middle" font-weight="bold">antlr</text>
+<text x="108" y="49" text-anchor="middle" fill="#14796c">Z</text>
+<text x="727" y="49" text-anchor="middle" >0.97</text>
+<path d="M144 44h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M239 37v14" stroke="#536370"/>
+<circle cx="243.9" cy="44" r="5" fill="#14796c"/>
+<text x="276" y="49" text-anchor="middle" >99.9</text>
+<path d="M323 44h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M418 37v14" stroke="#536370"/>
+<circle cx="423.0" cy="44" r="5" fill="#14796c"/>
+<text x="455" y="49" text-anchor="middle" >100.0</text>
+<path d="M502 44h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M597 37v14" stroke="#536370"/>
+<circle cx="596.37" cy="44" r="5" fill="#14796c"/>
+<text x="634" y="49" text-anchor="middle" >94.4</text>
+<text x="108" y="73" text-anchor="middle" fill="#a84b21">S30</text>
+<text x="727" y="73" text-anchor="middle" >0.90</text>
+<path d="M144 68h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M239 61v14" stroke="#536370"/>
+<circle cx="243.99" cy="68" r="5" fill="#a84b21"/>
+<text x="276" y="73" text-anchor="middle" >100.0</text>
+<path d="M323 68h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M418 61v14" stroke="#536370"/>
+<circle cx="423.0" cy="68" r="5" fill="#a84b21"/>
+<text x="455" y="73" text-anchor="middle" >100.0</text>
+<path d="M502 68h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M597 61v14" stroke="#536370"/>
+<circle cx="599.1800000000001" cy="68" r="5" fill="#a84b21"/>
+<text x="634" y="73" text-anchor="middle" >97.2</text>
+<text x="43" y="123" text-anchor="middle" font-weight="bold">luindex</text>
+<text x="108" y="111" text-anchor="middle" fill="#14796c">Z</text>
+<text x="727" y="111" text-anchor="middle" >1.07</text>
+<path d="M144 106h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M239 99v14" stroke="#536370"/>
+<circle cx="238.2" cy="106" r="5" fill="#14796c"/>
+<text x="276" y="111" text-anchor="middle" >94.2</text>
+<path d="M323 106h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M418 99v14" stroke="#536370"/>
+<circle cx="423.0" cy="106" r="5" fill="#14796c"/>
+<text x="455" y="111" text-anchor="middle" >100.0</text>
+<path d="M502 106h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M597 99v14" stroke="#536370"/>
+<circle cx="542.38" cy="106" r="5" fill="#14796c"/>
+<text x="634" y="111" text-anchor="middle" >40.4</text>
+<text x="108" y="135" text-anchor="middle" fill="#a84b21">S30</text>
+<text x="727" y="135" text-anchor="middle" >0.94</text>
+<path d="M144 130h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M239 123v14" stroke="#536370"/>
+<circle cx="244.0" cy="130" r="5" fill="#a84b21"/>
+<text x="276" y="135" text-anchor="middle" >100.0</text>
+<path d="M323 130h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M418 123v14" stroke="#536370"/>
+<circle cx="423.0" cy="130" r="5" fill="#a84b21"/>
+<text x="455" y="135" text-anchor="middle" >100.0</text>
+<path d="M502 130h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M597 123v14" stroke="#536370"/>
+<circle cx="602.0" cy="130" r="5" fill="#a84b21"/>
+<text x="634" y="135" text-anchor="middle" >100.0</text>
+<text x="43" y="185" text-anchor="middle" font-weight="bold">lusearch</text>
+<text x="108" y="173" text-anchor="middle" fill="#14796c">Z</text>
+<text x="727" y="173" text-anchor="middle" >1.09</text>
+<path d="M144 168h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M239 161v14" stroke="#536370"/>
+<circle cx="238.88" cy="168" r="5" fill="#14796c"/>
+<text x="276" y="173" text-anchor="middle" >94.9</text>
+<path d="M323 168h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M418 161v14" stroke="#536370"/>
+<circle cx="418.45" cy="168" r="5" fill="#14796c"/>
+<text x="455" y="173" text-anchor="middle" >95.5</text>
+<path d="M502 168h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M597 161v14" stroke="#536370"/>
+<circle cx="554.68" cy="168" r="5" fill="#14796c"/>
+<text x="634" y="173" text-anchor="middle" >52.7</text>
+<text x="108" y="197" text-anchor="middle" fill="#a84b21">S30</text>
+<text x="727" y="197" text-anchor="middle" >0.83</text>
+<path d="M144 192h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M239 185v14" stroke="#536370"/>
+<circle cx="243.98000000000002" cy="192" r="5" fill="#a84b21"/>
+<text x="276" y="197" text-anchor="middle" >100.0</text>
+<path d="M323 192h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M418 185v14" stroke="#536370"/>
+<circle cx="423.0" cy="192" r="5" fill="#a84b21"/>
+<text x="455" y="197" text-anchor="middle" >100.0</text>
+<path d="M502 192h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M597 185v14" stroke="#536370"/>
+<circle cx="601.11" cy="192" r="5" fill="#a84b21"/>
+<text x="634" y="197" text-anchor="middle" >99.1</text>
+<text x="43" y="247" text-anchor="middle" font-weight="bold">pmd</text>
+<text x="108" y="235" text-anchor="middle" fill="#14796c">Z</text>
+<text x="727" y="235" text-anchor="middle" >0.77</text>
+<path d="M144 230h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M239 223v14" stroke="#536370"/>
+<circle cx="218.47" cy="230" r="5" fill="#14796c"/>
+<text x="276" y="235" text-anchor="middle" >74.5</text>
+<path d="M323 230h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M418 223v14" stroke="#536370"/>
+<circle cx="418.77" cy="230" r="5" fill="#14796c"/>
+<text x="455" y="235" text-anchor="middle" >95.8</text>
+<path d="M502 230h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M597 223v14" stroke="#536370"/>
+<circle cx="562.9" cy="230" r="5" fill="#14796c"/>
+<text x="634" y="235" text-anchor="middle" >60.9</text>
+<text x="108" y="259" text-anchor="middle" fill="#a84b21">S30</text>
+<text x="727" y="259" text-anchor="middle" >1.60</text>
+<path d="M144 254h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M239 247v14" stroke="#536370"/>
+<circle cx="203.68" cy="254" r="5" fill="#a84b21"/>
+<text x="276" y="259" text-anchor="middle" >59.7</text>
+<path d="M323 254h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M418 247v14" stroke="#536370"/>
+<circle cx="420.72" cy="254" r="5" fill="#a84b21"/>
+<text x="455" y="259" text-anchor="middle" >97.7</text>
+<path d="M502 254h100" stroke="#d5e2e8" stroke-width="4"/>
+<path d="M597 247v14" stroke="#536370"/>
+<circle cx="596.16" cy="254" r="5" fill="#a84b21"/>
+<text x="634" y="259" text-anchor="middle" >94.2</text></g></svg>

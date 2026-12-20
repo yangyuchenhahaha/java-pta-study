@@ -1,0 +1,1 @@
+{"app": 6151, "benchmark": "xalan", "contexts": 32987, "exit": 0, "policy": "S1", "reach": 13702, "rep": 5, "rss_kib": 1843648, "seconds": 17.164, "solver_s": [7.04, 4.23], "status": "ok"}

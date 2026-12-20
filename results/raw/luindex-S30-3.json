@@ -1,0 +1,1 @@
+{"app": 691, "benchmark": "luindex", "contexts": 138536, "exit": 0, "policy": "S30", "reach": 7891, "rep": 3, "rss_kib": 2984976, "seconds": 22.78, "solver_s": [3.84, 12.96], "status": "ok"}

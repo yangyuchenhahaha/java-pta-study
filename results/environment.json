@@ -1,0 +1,23 @@
+{
+  "cpu": "INTEL(R) XEON(R) GOLD 6530",
+  "os": "4.18.0-553.134.1.el8_10.x86_64",
+  "seed": 417,
+  "jobs": 16,
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Corretto-17.0.21.1.2 (build 17.0.21.1+2-LTS)\nOpenJDK 64-Bit Server VM Corretto-17.0.21.1.2 (build 17.0.21.1+2-LTS, mixed mode, sharing)\n",
+  "vm": [
+    "-Xmx4g",
+    "-XX:ActiveProcessorCount=3"
+  ],
+  "limit": 80,
+  "options": {
+    "CI": "cs:ci",
+    "C1": "cs:1-call",
+    "O1": "cs:1-obj",
+    "T2": "cs:2-type",
+    "O2": "cs:2-obj-1h",
+    "Z": "cs:2-obj-1h;advanced:zipper",
+    "S30": "advanced:scaler",
+    "S1": "advanced:scaler=1000000",
+    "S10": "advanced:scaler=10000000"
+  }
+}

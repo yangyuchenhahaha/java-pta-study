@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 469">
+<g font-family="TeX Gyre Termes, Liberation Serif, serif" font-size="17" fill="#192d43">
+<text x="56" y="63" text-anchor="middle" font-weight="bold">antlr</text>
+<text x="126" y="37" text-anchor="middle" >O2</text>
+<rect x="164" y="23" width="52.951812499999996" height="17" fill="#284968"/>
+<text x="246.9518125" y="37" text-anchor="middle" >19.7</text>
+<path d="M216.5379375 32 H218.002625 M216.5379375 26 v12 M218.002625 26 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="23" width="99.83818181818182" height="17" fill="#284968"/>
+<text x="615.8381818181819" y="37" text-anchor="middle" >2554</text>
+<text x="126" y="67" text-anchor="middle" >Z</text>
+<rect x="164" y="53" width="54.816937499999995" height="17" fill="#14796c"/>
+<text x="248.8169375" y="67" text-anchor="middle" >20.4</text>
+<path d="M218.7201875 62 H220.4885625 M218.7201875 56 v12 M220.4885625 56 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="53" width="112.50363636363636" height="17" fill="#14796c"/>
+<text x="628.5036363636364" y="67" text-anchor="middle" >2878</text>
+<text x="126" y="97" text-anchor="middle" >S30</text>
+<rect x="164" y="83" width="59.03362500000001" height="17" fill="#b45727"/>
+<text x="253.033625" y="97" text-anchor="middle" >22.0</text>
+<path d="M222.21393750000001 92 H225.2239375 M222.21393750000001 86 v12 M225.2239375 86 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="83" width="113.75454545454545" height="17" fill="#b45727"/>
+<text x="629.7545454545455" y="97" text-anchor="middle" >2910</text>
+<text x="56" y="179" text-anchor="middle" font-weight="bold">luindex</text>
+<text x="126" y="153" text-anchor="middle" >O2</text>
+<rect x="164" y="139" width="55.4619375" height="17" fill="#284968"/>
+<text x="249.4619375" y="153" text-anchor="middle" >20.6</text>
+<path d="M219.16899999999998 148 H219.7414375 M219.16899999999998 142 v12 M219.7414375 142 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="139" width="99.68181818181819" height="17" fill="#284968"/>
+<text x="615.6818181818182" y="153" text-anchor="middle" >2550</text>
+<text x="126" y="183" text-anchor="middle" >Z</text>
+<rect x="164" y="169" width="51.672562500000005" height="17" fill="#14796c"/>
+<text x="245.6725625" y="183" text-anchor="middle" >19.2</text>
+<path d="M214.07887499999998 178 H219.4350625 M214.07887499999998 172 v12 M219.4350625 172 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="169" width="107.85181818181819" height="17" fill="#14796c"/>
+<text x="623.8518181818182" y="183" text-anchor="middle" >2759</text>
+<text x="126" y="213" text-anchor="middle" >S30</text>
+<rect x="164" y="199" width="59.1599375" height="17" fill="#b45727"/>
+<text x="253.1599375" y="213" text-anchor="middle" >22.0</text>
+<path d="M220.6095 208 H225.22125 M220.6095 202 v12 M225.22125 202 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="199" width="110.5490909090909" height="17" fill="#b45727"/>
+<text x="626.5490909090909" y="213" text-anchor="middle" >2828</text>
+<text x="56" y="295" text-anchor="middle" font-weight="bold">lusearch</text>
+<text x="126" y="269" text-anchor="middle" >O2</text>
+<rect x="164" y="255" width="72.13250000000001" height="17" fill="#284968"/>
+<text x="266.1325" y="269" text-anchor="middle" >26.8</text>
+<path d="M233.267625 264 H237.93312500000002 M233.267625 258 v12 M237.93312500000002 258 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="255" width="131.50181818181818" height="17" fill="#284968"/>
+<text x="647.5018181818182" y="269" text-anchor="middle" >3364</text>
+<text x="126" y="299" text-anchor="middle" >Z</text>
+<rect x="164" y="285" width="66.46187499999999" height="17" fill="#14796c"/>
+<text x="260.46187499999996" y="299" text-anchor="middle" >24.7</text>
+<path d="M230.1125 294 H231.26274999999998 M230.1125 288 v12 M231.26274999999998 288 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="285" width="115.94363636363636" height="17" fill="#14796c"/>
+<text x="631.9436363636364" y="299" text-anchor="middle" >2966</text>
+<text x="126" y="329" text-anchor="middle" >S30</text>
+<rect x="164" y="315" width="87.03468749999999" height="17" fill="#b45727"/>
+<text x="281.0346875" y="329" text-anchor="middle" >32.4</text>
+<path d="M244.539 324 H251.0669375 M244.539 318 v12 M251.0669375 318 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="315" width="136.2709090909091" height="17" fill="#b45727"/>
+<text x="652.2709090909091" y="329" text-anchor="middle" >3486</text>
+<text x="56" y="411" text-anchor="middle" font-weight="bold">pmd</text>
+<text x="126" y="385" text-anchor="middle" >O2</text>
+<rect x="164" y="371" width="143.0045625" height="17" fill="#284968"/>
+<text x="337.0045625" y="385" text-anchor="middle" >53.2</text>
+<path d="M305.3866875 380 H307.8699375 M305.3866875 374 v12 M307.8699375 374 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="371" width="171.37454545454545" height="17" fill="#284968"/>
+<text x="687.3745454545455" y="385" text-anchor="middle" >4384</text>
+<text x="126" y="415" text-anchor="middle" >Z</text>
+<rect x="164" y="401" width="184.647375" height="17" fill="#14796c"/>
+<text x="378.647375" y="415" text-anchor="middle" >68.7</text>
+<path d="M342.0065625 410 H355.42525 M342.0065625 404 v12 M355.42525 404 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="401" width="170.55363636363637" height="17" fill="#14796c"/>
+<text x="686.5536363636363" y="415" text-anchor="middle" >4363</text>
+<text x="126" y="445" text-anchor="middle" >S30</text>
+<rect x="164" y="431" width="89.1605" height="17" fill="#b45727"/>
+<text x="283.1605" y="445" text-anchor="middle" >33.2</text>
+<path d="M248.1725 440 H254.63324999999998 M248.1725 434 v12 M254.63324999999998 434 v12" stroke="#0e1724" stroke-width="2.5"/>
+<rect x="486" y="431" width="125.67727272727272" height="17" fill="#b45727"/>
+<text x="641.6772727272727" y="445" text-anchor="middle" >3215</text>
+<text x="270" y="14" text-anchor="middle" >Time (s)</text>
+<text x="588" y="14" text-anchor="middle" >Peak RSS (MiB)</text></g></svg>
